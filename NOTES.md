@@ -1,0 +1,6 @@
+- Fixed experience parsing to use the first (minimum) year value in ranges.
+- City aliases and city matching now ignore input casing.
+- Duplicate keys now compare company, title and city case-insensitively.
+- Added search(jobs, city, role_contains, fresher_only) with newest-first sorting.
+- Added a dependency-free GET /jobs endpoint; city and q query parameters are supported.
+- Kept the existing feed structure and tests unchanged; no implementation was discarded.
